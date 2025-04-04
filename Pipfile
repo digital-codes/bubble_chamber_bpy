@@ -9,7 +9,7 @@ bpy = {version = "*",sys_platform = "== 'win32'"}
 numpy = "*"
 
 [dev-packages]
-black = "==19.10b0"
+black = "==24.3.0"
 flake8 = "*"
 isort = {extras = ["pipfile"],version = "*"}
 mypy = "*"
